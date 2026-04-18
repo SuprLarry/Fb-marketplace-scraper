@@ -1,0 +1,7 @@
+playwright>=1.40.0
+playwright-stealth>=1.0.6
+geopy>=2.4.0
+anthropic>=0.20.0
+python-dotenv>=1.0.0
+rich>=13.7.0
+requests>=2.31.0
